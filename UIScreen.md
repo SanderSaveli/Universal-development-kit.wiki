@@ -19,15 +19,27 @@
 public virtual void Show(Action callback= null)
 ```
 
-Отображает экран с анимацией появления.  
+Отображает экран и задний фон с анимацией появления.  
 
 1. callback `Action` - Функция, которая будет вызвана после завершения анимации открытия. Необязательный параметр. 
+
+### ShowImmediately
+```cs
+public virtual void ShowImmediately()
+```
+Отображает экран и задний фон без анимации появления.  
 
 ### Hide
 ```cs
 public virtual void Hide(Action callback= null)
 ```
 
-Скрывает экран с анимацией скрытия.
+Скрывает экран и задний фон с анимацией скрытия.
  
 1. callback `Action` - Функция, которая будет вызвана после завершения анимации открытия. Необязательный параметр. 
+
+### HideImmediately
+```cs
+public virtual void HideImmediately()
+```
+Скрывает экран и задний фон без анимации скрытия.  
