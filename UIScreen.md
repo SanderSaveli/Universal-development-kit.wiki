@@ -44,7 +44,7 @@ public class UiScreenDemo : MonoBehaviour
 
 ---
 # Параметры
-
+public 
 1. **ShowTime** `float` - Время анимации показа/скрытия экрана.
 2. **DelayTime** `float` - Задержка перед началом анимации.
 3. **IsDisableWhileHidden** `bool` - Отключать ли gameObject на котором находится компонент после скрытия экрана.  
