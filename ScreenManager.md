@@ -51,6 +51,7 @@ public class MainMenuScreenManager : ScreenManager<MenuScreenType, MenuPopupType
 }
 ```
 Выше приведен пример реализации экранного менеджера, основанный на SignalBus. В поля Screens и Popups в инспекторе были переданы UiScreen, относящиеся к соответствующим типам MenuScreenType и MenuPopupType. Для попапов был настроен параметр order, отвечающий за то, в каком порядке будут показываться экраны, находящиеся в очереди, сортировка производится по убыванию. 
+
 ---
 # Параметры
 public
