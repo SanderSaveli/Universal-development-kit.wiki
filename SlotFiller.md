@@ -19,8 +19,8 @@ public class ItemData
 // Конкретный слот для ItemData
 public class ItemSlot : MonoBehaviour, ISlot<ItemData>
 {
-    [SerializeField] private TMPro.TextMeshProUGUI _title;
-    [SerializeField] private TMPro.TextMeshProUGUI _value;
+    [SerializeField] private TMPro.TMP_Text _title;
+    [SerializeField] private TMPro.TMP_Text _value;
 
     public void Fill(ItemData data)
     {
