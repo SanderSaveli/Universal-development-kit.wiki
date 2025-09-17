@@ -71,6 +71,7 @@ protected
 `cs
 public virtual void FillItems(List<T> items)
 `
+
 Создаёт слоты для каждого элемента из списка и передаёт в них соответствующие данные.
 1. items `List<T>` - список данных, которыми будут заполнены слоты.
 
@@ -78,4 +79,5 @@ public virtual void FillItems(List<T> items)
 `cs
 public virtual void SlotCreated(TSlot slot)
 `
+
 Вызывается при создании каждого нового слота, может быть использован для расширения логики создания слота.
