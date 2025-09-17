@@ -30,7 +30,13 @@ public class ItemSlot : MonoBehaviour, ISlot<ItemData>
 
 // Класс, который заполняет контейнер слотами
 public class ItemSlotFiller : SlotFiller<ItemSlot, ItemData>
-{}
+{
+    public override void SlotCreated(ItemSlot slot)
+    {
+        // Дополнительная логика при создании нового слота
+        Debug.Log("Создан новый слот: " + slot.name);
+    }
+}
 
 // Пример использования
 public class Example : MonoBehaviour
