@@ -7,3 +7,4 @@
 ### Инструменты: 
 * ProceduralImage - добавляет возможность скругления углов у классического компонента image
 * [SlotFiller](https://github.com/SanderSaveli/Universal-development-kit/wiki/SlotFiller)- автоматическое создание и заполнение однотипных UI-элементов на основе списка данных.
+* [TextsManager](https://github.com/SanderSaveli/Universal-development-kit/wiki/TextsManager) - управление текстами приложения с поддержкой локализации.
