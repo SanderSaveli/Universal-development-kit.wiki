@@ -7,6 +7,7 @@
 * [SlotFiller](https://github.com/SanderSaveli/Universal-development-kit/wiki/SlotFiller)- автоматическое создание и заполнение однотипных UI-элементов на основе списка данных.
 * [TextsManager](https://github.com/SanderSaveli/Universal-development-kit/wiki/TextsManager) - управление текстами приложения с поддержкой локализации.
 * [IStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/IStorageService) - интерфейс для локального сохранения данных с несколькими реализациями ([JsonToFileStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToFileStorageService),  [JsonToStreamingAssetsStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToStreamingAssetsStorageService))
+* [ObjectPool](https://github.com/SanderSaveli/Universal-development-kit/wiki/ObjectPool) - универсальный пул объектов, позволяющий эффективно управлять созданием и повторным использованием экземпляров префаба.
 
 ### UI Элементы: 
 * ProceduralImage - добавляет возможность скругления углов у классического компонента image
