@@ -6,7 +6,7 @@
 * [ScreenManager](https://github.com/SanderSaveli/Universal-development-kit/wiki/ScreenManager)- Предоставляет контроль над сменой экранов пользовательского интерфейса. 
 * [SlotFiller](https://github.com/SanderSaveli/Universal-development-kit/wiki/SlotFiller)- автоматическое создание и заполнение однотипных UI-элементов на основе списка данных.
 * [TextsManager](https://github.com/SanderSaveli/Universal-development-kit/wiki/TextsManager) - управление текстами приложения с поддержкой локализации.
-* [IStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/IStorageService) - интерфейс для локального сохранения данных с несколькими реализациями ( [JsonToFileStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToFileStorageService), [JsonToStreamingAssetsStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToStreamingAssetsStorageService))
+* [IStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/IStorageService) - интерфейс для локального сохранения данных с несколькими реализациями ([JsonToFileStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToFileStorageService), [JsonToStreamingAssetsStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToStreamingAssetsStorageService))
 
 ### UI Элементы: 
 * ProceduralImage - добавляет возможность скругления углов у классического компонента image
