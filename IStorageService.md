@@ -2,6 +2,10 @@
 Интерфейс для реализации сервисов сохранения и загрузки данных.
 Позволяет абстрагироваться от конкретного способа хранения и предоставляет единый способ работать с сохранением и чтением данных через ключи.
 
+Имеет несколько реализаций: 
+* [JsonToStreamingAssetsStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToStreamingAssetsStorageService) - сохраняет и загружает данные в формате JSON в папку StreamingAssets. Предназначен для работы с данными, которые должны быть доступны в сборке проекта (например, предзагруженные конфигурации или текстовые ресурсы).
+* [JsonToFileStorageService](https://github.com/SanderSaveli/Universal-development-kit/wiki/JsonToFileStorageService) - охраняет и загружает данные в виде JSON-файлов на локальной файловой системе.
+
 ---
 # Пример использования
 ```cs
