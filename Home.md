@@ -12,3 +12,4 @@
 ### UI Элементы: 
 * ProceduralImage - добавляет возможность скругления углов у классического компонента image
 * [UIToggleSwitch](https://github.com/SanderSaveli/Universal-development-kit/wiki/UIToggleSwitch) - компонент, реализующий переключатель «вкл/выкл»
+* [RadioButtonGroup](https://github.com/SanderSaveli/Universal-development-kit/wiki/RadioButtonGroup) - класс для управления группой радио-кнопок, гарантирующий, что всегда будет выбран один и только элемент
