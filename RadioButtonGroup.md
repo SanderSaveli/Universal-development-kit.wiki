@@ -55,8 +55,8 @@ public
 2. OnValueChanged `Action<T>` — событие, вызываемое при изменении выбранного значения.
 
 private
-_startSelectedElement `int` — индекс радио-кнопки, которая будет выбрана по умолчанию.
-_radioButtons `List<RadioButton<T>>` — список радио-кнопок, входящих в группу.
+1. _startSelectedElement `int` — индекс радио-кнопки, которая будет выбрана по умолчанию.
+2. _radioButtons `List<RadioButton<T>>` — список радио-кнопок, входящих в группу.
 
 ---
 # Методы 
